@@ -8,6 +8,7 @@ export default function Button({label, className, logo: Logo}) {
       >
         {Logo && <Logo />}{label}
       </a>
+      {/* this is the reusable button */}
     </div>
   );
 }

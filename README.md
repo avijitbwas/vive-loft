@@ -4,7 +4,7 @@ A modern, responsive **digital product landing page** built with **React** and *
 
 ---
 
-[## 🌐 Live Demo](https://vive-loft.vercel.app)
+## [🌐 Live Demo](https://vive-loft.vercel.app)
 
 ---
 
