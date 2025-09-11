@@ -126,8 +126,8 @@ vive-loft
 ### 📥 Clone the Repository
 
 ```bash
-git clone https://github.com/devo-ab/viveloft.git
-cd viveloft
+git clone https://github.com/devo-ab/vive-loft.git
+cd vive-loft
 ```
 
 ### Install Dependencies
