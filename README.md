@@ -1,6 +1,6 @@
-# 🚀 Viveloft – Digital Product Webpage
+# Viveloft | Digital Product Webpage
 
-A modern, responsive **digital product landing page** built with **React** and **Tailwind CSS**. This single-page website is optimized for all devices and focuses on performance, accessibility, and clean design.
+A modern, responsive **digital product landing page** built with **React** and **Tailwind CSS**. This single page website is optimized for all devices and focuses on performance, accessibility, and clean design.
 
 ---
 
@@ -8,7 +8,7 @@ A modern, responsive **digital product landing page** built with **React** and *
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **React 19**
 - **Tailwind CSS 4**
@@ -17,7 +17,7 @@ A modern, responsive **digital product landing page** built with **React** and *
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 ```
 vive-loft
@@ -92,7 +92,7 @@ vive-loft
 
 ---
 
-## 📦 Dependencies
+## Dependencies
 
 ```json
 "dependencies": {
@@ -108,25 +108,25 @@ vive-loft
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
-### 🖼️ Hero Section
+### Hero Section
 ![Hero](./src/preview/hero.png)
 
-### 🖼️ Package
+### Package
 ![Products](./src/preview/package.png)
 
-### 🖼️ Full Preview
+### Full Preview
 ![Preview](./src/preview/full%20preview.png)
 
 ---
 
-## 👥 How to Clone, Setup & Run
+## How to Clone, Setup & Run
 
-### 📥 Clone the Repository
+### Clone the Repository
 
 ```bash
-git clone https://github.com/devo-ab/vive-loft.git
+git clone https://github.com/avijitbwas/vive-loft.git
 cd vive-loft
 ```
 
@@ -148,12 +148,26 @@ npm run build
 npm run preview
 ```
 
-# 👤 Author
-# Avi Jit
+# Author
+# Avijit Biswas
 ## :mailbox: Reach me out
 <p align="left">
-<a href="https://linkedin.com/in/itsavijitb" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="itsavijitb" height="30" width="40" /></a>
-<a href="https://twitter.com/itsavijitb" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="itsavijitb" height="30" width="40" /></a>
-<a href="https://facebook.com/itsavijitb" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="itsavijitb" height="30" width="40" /></a>
-<a href="https://instagram.com/itsavijitb" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="itsavijitb" height="30" width="40" /></a>
+<a href="avijit0ae@gmail.com" target="_blank">
+  <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/mail.png" alt="Email" height="35" width="35" />
+</a>
+<a href="https://www.linkedin.com/in/avijitbwasb" target="_blank">
+  <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/linkedin.png" alt="LinkedIn" height="35" width="35" />
+</a>
+<a href="https://discord.com/users/avijitbwas" target="_blank">
+  <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/discord.png" alt="Discord" height="35" width="35" />
+</a>
+<a href="https://x.com/avijitbwas" target="_blank">
+  <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/x.png" alt="X" height="35" width="35" />
+</a>
+<a href="https://www.instagram.com/avijitbwas" target="_blank">
+  <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/instagram.png" alt="Instagram" height="35" width="35" />
+</a>
+<a href="https://www.facebook.com/avijitbwas" target="_blank">
+  <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/facebook.png" alt="Facebook" height="35" width="35" />
+</a>
 </p>
