@@ -4,7 +4,7 @@ A modern, responsive **digital product landing page** built with **React** and *
 
 ---
 
-## [🌐 Live Demo](https://vive-loft.vercel.app)
+## [Live Demo](https://vive-loft.vercel.app)
 
 ---
 
@@ -106,8 +106,6 @@ vive-loft
 
 ---
 
----
-
 ## Screenshots
 
 ### Hero Section
@@ -148,11 +146,11 @@ npm run build
 npm run preview
 ```
 
-# Author
+# 👤 Author
 # Avijit Biswas
 ## :mailbox: Reach me out
 <p align="left">
-<a href="avijit0ae@gmail.com" target="_blank">
+<a href="mailto:avijit0ae@gmail.com" target="_blank">
   <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/mail.png" alt="Email" height="35" width="35" />
 </a>
 <a href="https://www.linkedin.com/in/avijitbwasb" target="_blank">
